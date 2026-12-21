@@ -2,6 +2,18 @@
 
 Record of when the Charter data in this explorer changed, kept by `refresh.py`. A refresh is logged here only when American Legal Publishing's `currentThrough` version string advances. Section-level notes compare the new data against the prior copy by record id.
 
+## 2026-12-21
+
+- Currency: `Current through Local Law 2026/171, enacted November 21, 2026,and includes amendments effective through November 27, 2026.` -> `Current through Local Law 2026/178, enacted December 12, 2026,and includes amendments effective through December 12, 2026.`
+- 28 section(s) with changed text: § 1057-a, § 1152, § 1301, § 1528, § 195, § 197-e, § 20-t, § 20-v, § 218, § 2903, § 311, § 325, § 326, § 332, § 364 (+13 more)
+- 6 section(s) added: Chapter 16, § 20-v, § 20-w, § 644, § 650, § 825
+- 4 section(s) removed: Chapter 16, § 20-t, § 20-w, § 650
+
+## 2026-11-30
+
+- Currency: `Current through Local Law 2026/165, enacted November 19, 2026,and includes amendments effective through November 19, 2026.` -> `Current through Local Law 2026/171, enacted November 21, 2026,and includes amendments effective through November 27, 2026.`
+- 1 section(s) with changed text: § 1057-a
+
 ## 2026-11-23
 
 - Currency: `Current through Local Law 2026/164, enacted November 10, 2026,and includes amendments effective through November 12, 2026.` -> `Current through Local Law 2026/165, enacted November 19, 2026,and includes amendments effective through November 19, 2026.`
